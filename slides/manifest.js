@@ -54,6 +54,17 @@ window.DECK_MANIFEST = [
   { file: "s047-one-shock-seven-steps-a-constraint.html" },                  // One shock, seven steps, a constraint nobody named
   { file: "s048-the-loudest-signal-is-not-the.html",hidden:true },                       // The loudest signal is not the constraint
   { file: "s123-when-the-limit-itself-is-eroding.html",hidden:true },                    // When the limit itself is eroding.
+  // Four questions: after the Lab 2 reveal, because it uses the answer
+  { file: "q01-is-this-the-real-problem.html" },                             // Is this the real problem?
+  { file: "q02-what-a-summary-would-say.html" },                             // What a summary would say
+  { file: "q03-write-one-sentence-first.html" },                             // Write one sentence first
+  { file: "q04-four-questions-test-the-sentence.html" },                     // Four questions test the sentence
+  { file: "q05-boundary.html" },                                             // Boundary
+  { file: "q06-compression.html" },                                          // Compression
+  { file: "q07-observer.html" },                                             // Observer
+  { file: "q08-feedback.html" },                                             // Feedback
+  { file: "q09-rewrite-the-sentence.html" },                                 // Rewrite the sentence
+  { file: "q10-try-it-on-your-own-decision.html" },                          // Try it on your own decision
   { file: "s050-iii.html" },                                                 // III
   { file: "s052-i.html" },                                                   // I
   { file: "s053-slide-53.html" },                                            // Slide 53

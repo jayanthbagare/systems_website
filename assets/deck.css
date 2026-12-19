@@ -253,6 +253,34 @@ html[data-theme="dark"] .flow.image img { filter: brightness(.9); }
 .flow.dense .card li { margin: 0 0 8px; }
 .flow .ref { color: var(--muted); font-style: normal; white-space: nowrap; }
 
+/* Four questions (slides/q*.html) */
+.slide.flow.quest { padding-top: 96px; }
+.flow.quest .lede { font-size: 38px; max-width: none; margin: 0 0 32px; }
+.flow.quest.night .kicker, .flow.quest.night .lede, .flow.section.night h1 em { color: var(--accent-night); }
+.flow.quest .card { font-size: 30px; border: 2px solid var(--rule); }
+.flow.quest .card.key { background: var(--accent-tint); border-color: var(--accent); }
+.flow.quest .card h3 { font-size: 36px; color: var(--accent-deep); }
+.flow.quest .card p { margin: 0 0 14px; max-width: none; }
+.flow.quest .card p:last-child { margin-bottom: 0; }
+.flow.quest .card .say { font-size: 36px; line-height: 1.35; margin-bottom: 24px; }
+.flow.quest .cards + .card, .flow.quest .gtable + .card, .flow.quest .cards + .lede { margin-top: 36px; }
+.flow.quest .ask { font-family: var(--serif); font-style: italic; font-size: 36px; margin: 40px 0 0; }
+.flow.quest .gtable.big { font-size: 32px; }
+.flow.quest .gtable.big th { font-size: 28px; color: var(--accent-deep); }
+.flow.quest .gtable.big td { padding: 18px 22px 18px 0; }
+.flow.quest .gtable.big td.act { font-size: 34px; width: 28%; }
+.flow.quest .gtable.big tr.yes td { font-weight: 700; color: var(--accent-deep); }
+.flow.quest .qn { position: absolute; width: 560px; height: 208px; padding: 24px 36px; }
+.flow.quest .qloop { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; }
+.flow.quest .qloop path { fill: none; stroke: var(--accent); stroke-width: 4; }
+.flow.quest .qloop .tip { fill: var(--accent); stroke: none; }
+.flow .qsteps { list-style: none; counter-reset: q; max-width: none; margin: 48px 0 72px; padding: 0; }
+.flow .qsteps li { counter-increment: q; display: grid; grid-template-columns: 110px 620px 1fr; align-items: baseline; margin: 0 0 48px; }
+.flow .qsteps li::before { content: counter(q); font-family: var(--serif); font-style: italic; font-size: 72px; line-height: 1; color: var(--accent-night); }
+.flow .qsteps b { font-family: var(--serif); font-weight: 400; font-size: 44px; }
+.flow .qsteps span { color: var(--night-muted); }
+.flow.quest .qsteps + .lede { font-size: 56px; }
+
 /* Off-screen area the PowerPoint export renders each slide into */
 .export-holder { position: fixed; left: -100000px; top: 0; width: 1920px; height: 1080px; overflow: hidden; pointer-events: none; }
 .controls button[aria-busy="true"] { opacity: .45; cursor: progress; }
