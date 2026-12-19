@@ -48,13 +48,7 @@ window.DECK_MANIFEST = [
   { file: "s039-subordinate-everything-else.html",hidden:true },           // Subordinate everything else.
   { file: "s040-elevate-the-constraint.html",hidden:true },                              // Elevate the constraint.
   { file: "s041-repeat-the-constraint-will-move.html",hidden:true },       // Repeat. The constraint will move.
-  { file: "s042-find-the-bottleneck.html" },                                 // Find the bottleneck
-  { file: "s044-four-defensible-answers-one-is-the.html" },                  // Four defensible answers. One is the constraint.
-  { file: "s046-the-constraint-is-the-healthy-vendor.html" },                // The constraint is the healthy vendor pool.
-  { file: "s047-one-shock-seven-steps-a-constraint.html" },                  // One shock, seven steps, a constraint nobody named
-  { file: "s048-the-loudest-signal-is-not-the.html",hidden:true },                       // The loudest signal is not the constraint
-  { file: "s123-when-the-limit-itself-is-eroding.html",hidden:true },                    // When the limit itself is eroding.
-  // Four questions: after the Lab 2 reveal, because it uses the answer
+  // Four questions: before Lab 2. Uses its own case, so Meridian's answer stays hidden
   { file: "q01-is-this-the-real-problem.html" },                             // Is this the real problem?
   { file: "q02-what-a-summary-would-say.html" },                             // What a summary would say
   { file: "q03-write-one-sentence-first.html" },                             // Write one sentence first
@@ -64,7 +58,13 @@ window.DECK_MANIFEST = [
   { file: "q07-observer.html" },                                             // Observer
   { file: "q08-feedback.html" },                                             // Feedback
   { file: "q09-rewrite-the-sentence.html" },                                 // Rewrite the sentence
-  { file: "q10-try-it-on-your-own-decision.html" },                          // Try it on your own decision
+  { file: "q10-take-it-into-the-lab.html" },                                 // Take it into the lab
+  { file: "s042-find-the-bottleneck.html" },                                 // Find the bottleneck
+  { file: "s044-four-defensible-answers-one-is-the.html" },                  // Four defensible answers. One is the constraint.
+  { file: "s046-the-constraint-is-the-healthy-vendor.html" },                // The constraint is the healthy vendor pool.
+  { file: "s047-one-shock-seven-steps-a-constraint.html" },                  // One shock, seven steps, a constraint nobody named
+  { file: "s048-the-loudest-signal-is-not-the.html",hidden:true },                       // The loudest signal is not the constraint
+  { file: "s123-when-the-limit-itself-is-eroding.html",hidden:true },                    // When the limit itself is eroding.
   { file: "s050-iii.html" },                                                 // III
   { file: "s052-i.html" },                                                   // I
   { file: "s053-slide-53.html" },                                            // Slide 53
